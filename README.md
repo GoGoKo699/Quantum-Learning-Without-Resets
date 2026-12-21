@@ -129,4 +129,4 @@ Repeated experiments with newly prepared probes supply more purity. Existing sma
 
 ## Purpose and contact
 
-The project is currently under collaboration, and the manuscript is being written. For questions, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
+The manuscript is being written. For questions, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
